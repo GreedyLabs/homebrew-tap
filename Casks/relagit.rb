@@ -5,8 +5,7 @@ cask "relagit" do
   sha256 arm:   "8e1e86ddc2679e0b03500380a5729f097ac7252b2d4eb7324d1e9d91fb6a3f66",
          intel: "57efb58a7ab46d6566eb8769438a75655db372eed5a55ada661ecb6e0ce56c4c"
 
-  url "https://github.com/relagit/relagit/releases/download/v#{version}/RelaGit-mac-#{arch}.dmg",
-      verified: "github.com/relagit/relagit/"
+  url "https://github.com/relagit/relagit/releases/download/v#{version}/RelaGit-mac-#{arch}.dmg"
   name "RelaGit"
   desc "Elegant solution to graphical version control"
   homepage "https://rela.dev/"
