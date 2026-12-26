@@ -20,6 +20,8 @@ cask "parabolic" do
   app "Parabolic.app"
 
   zap trash: [
+    "~/Library/Application Support/Nickvision Parabolic",
+    "~/Library/Caches/Nickvision Parabolic",
     "~/Library/Caches/org.nickvision.tubeconverter",
     "~/Library/HTTPStorages/org.nickvision.tubeconverter",
     "~/Library/Preferences/org.nickvision.tubeconverter.plist",
