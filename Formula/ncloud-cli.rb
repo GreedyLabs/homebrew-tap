@@ -26,8 +26,9 @@ class NcloudCli < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/greedylabs/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "07b3e7524e5117b22744dbcee93c2574aa3b22b00b9c1ce157380438e2732847"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "0225c0963d15ed90b9c5622132170d7a23f537484f061583bb2a9c3aca539761"
+    manifest_sha256 "839e6d03c3d96410bb6b17456ac72ba76d27b665e73b3f3824377a2639f4bd3b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "6ed4b59d766fa6bac129bfd7c72a057bd4c4519d4cd8d0ad5db28573e5311dec"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "f77dd9c0b527bdf619e1f4ea8ec32b23356a6627c0e390d923159ac0e4bfad6e"
   end
 
   depends_on "openjdk"
