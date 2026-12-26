@@ -7,8 +7,9 @@ class WhaleReaper < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/greedylabs/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "6e3d9891ce298bb9863ad18e3e2cdebc7c5d2b419909960eb93ce4abba5dd38d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "6fb5b4d0936b3aac9a44d47d43780c927c23fe59447cfee031b06d2cdd35353b"
+    manifest_sha256 "ce4edfdb186c5f00465270495d7157828879aa76fcfbd0e980f4618b3515934f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "62a2e1bc4f4b9ac490974b20648e1fc9a45a0fb78c859d7a16fe0b0472624d38"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "1821cc94edbc49a415cc74bce3be117966a891569a61fd534c3555df90d3158d"
   end
 
   def install
