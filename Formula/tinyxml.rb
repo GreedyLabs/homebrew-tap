@@ -39,7 +39,11 @@ class Tinyxml < Formula
     system "cmake", "--build", "build"
     system "cmake", "--install", "build"
 
-    (lib/"pkgconfig/tinyxml.pc").write <<~EOS
+    (lib/"pkgconfig/tinyxml.pc").write pc_file
+  end
+
+  def pc_file
+    <<~EOS
       prefix=#{opt_prefix}
       exec_prefix=${prefix}
       libdir=${exec_prefix}/lib
