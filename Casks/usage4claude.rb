@@ -1,6 +1,6 @@
 cask "usage4claude" do
-  version "3.3.0"
-  sha256 "5d12b05042cfdb804d04aae4ce5bd8c94986e78cbf955f1daee5e16c21eab834"
+  version "3.6.0"
+  sha256 "a24fc23a8ea2c8e91364f2d40ce8222db1f9ee67f8877a9ad4906debae97bf0c"
 
   url "https://github.com/f-is-h/Usage4Claude/releases/download/v#{version}/Usage4Claude-v#{version}.dmg"
   name "Usage4Claude"
