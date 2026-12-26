@@ -20,6 +20,7 @@ cask "hdrview" do
   app "HDRView.app"
 
   zap trash: [
+    "~/Library/Application Support/HDRView",
     "~/Library/Preferences/com.im.hdrview.hdrview.plist",
     "~/Library/Saved Application State/com.im.hdrview.hdrview.savedState",
   ]
