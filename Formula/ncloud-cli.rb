@@ -1,9 +1,9 @@
 class NcloudCli < Formula
   desc "Command-line interface for Naver Cloud Platform"
   homepage "https://cli.ncloud-docs.com/docs/guide"
-  url "https://www.ncloud.com/api/support/download/files/cli/CLI_1.1.28_20260122.zip"
-  version "1.1.28"
-  sha256 "847836db4460c043be9c9b00c4bc76f2aac7a30fb8853f4646c078147b672638"
+  url "https://www.ncloud.com/api/support/download/files/cli/CLI_1.1.31_20261124.zip"
+  version "1.1.31"
+  sha256 "de6f69949f51155593bbc8603f92ebd82792989aef25897597460f1a8597eee3"
   license :cannot_represent
 
   livecheck do
