@@ -7,8 +7,10 @@ class Tinyxml < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/greedylabs/tap"
-    sha256 cellar: :any,                 arm64_tahoe:  "0b7d29233a1c162362fecb21c90752c50f9d80f2460d0b3a23847dfef10c9e5f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "cf3054b91520e7d5b61a4f5af2d8585daa578f2a8202c8a681b5f61f3b0a651e"
+    rebuild 1
+    manifest_sha256 "e3c8f396b153d7707750dc908113e8773ad5b79a30fa079ac0ad0ea2472388f0"
+    sha256 cellar: :any, arm64_tahoe:  "0112ad059cdcd5d63193e2c21714ddbd55f906502156fc3a2846951fe929de5b"
+    sha256 cellar: :any, x86_64_linux: "0dac72ba42812939bcb365c9a64638355545f209a9bd0f14845d0930f0d11d8e"
   end
 
   depends_on "cmake" => :build
