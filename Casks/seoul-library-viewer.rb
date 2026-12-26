@@ -16,6 +16,8 @@ cask "seoul-library-viewer" do
 
   app "서울도서관 전자책 뷰어.app"
 
+  uninstall quit: "kr.co.eco.ebookviewer3.seoul.mac"
+
   zap trash: [
     "~/Library/Application Scripts/kr.co.eco.ebookviewer3.seoul.mac",
     "~/Library/Containers/kr.co.eco.ebookviewer3.seoul.mac",
