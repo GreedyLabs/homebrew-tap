@@ -1,6 +1,6 @@
 cask "qstudio" do
-  version "5.01"
-  sha256 "86d0dd9bba334972957633db40ad83fab6702556fa87f806ba0d28ad3296ae62"
+  version "5.09"
+  sha256 "942a96702506dee38e0a0c96f3be6e10caa53f28b3010b5b387247bbba06b639"
 
   url "https://github.com/timeseries/qstudio/releases/download/#{version}/qstudio.jar"
   name "qstudio"
