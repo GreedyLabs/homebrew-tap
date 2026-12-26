@@ -19,13 +19,18 @@ cask "rapidraw" do
 
   app "RapidRAW.app"
 
-  zap trash: "~/Library/Application Support/io.github.CyberTimon.RapidRAW"
+  zap trash: [
+    "~/Library/Application Support/io.github.CyberTimon.RapidRAW",
+    "~/Library/Caches/io.github.CyberTimon.RapidRAW",
+    "~/Library/Logs/io.github.CyberTimon.RapidRAW",
+    "~/Library/WebKit/io.github.CyberTimon.RapidRAW",
+  ]
 
   caveats <<~EOS
-    The application is not signed. Run
+    The application is not signed or notarized by Apple. To open it, run
 
       xattr -r -d com.apple.quarantine /Applications/RapidRAW.app
 
-    with your own risk.
+    at your own risk.
   EOS
 end

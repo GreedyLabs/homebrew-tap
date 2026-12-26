@@ -25,10 +25,10 @@ cask "hdrview" do
   ]
 
   caveats <<~EOS
-    The application is not signed. Run
+    The application is not signed or notarized by Apple. To open it, run
 
       xattr -r -d com.apple.quarantine /Applications/HDRView.app
 
-    with your own risk.
+    at your own risk.
   EOS
 end
