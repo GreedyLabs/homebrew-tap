@@ -7,8 +7,9 @@ class GranterCli < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/greedylabs/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "c6587cdde823db56eb9e952a040310a388ba69eb18cbd715d447d2c9d96c2d58"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "acbea45eb23dcbdd07755a593460a2fb6af8a60febe66e1f8aa1f78a846841aa"
+    manifest_sha256 "6eddca05e39eef70d2b091f678d69f9fe3101c0543c5e98acefe2fcd4a532ffa"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "1e5ca6e141499e7ea3f677aeb63a781aed1c5632c913d60b470597133aceb070"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "ebdb0fe48e04e320e3ddf13c4b4270020f1cbdb64dcc1fa42ea0d245f95c6f51"
   end
 
   depends_on "node"
