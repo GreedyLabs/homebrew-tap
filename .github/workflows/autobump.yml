@@ -19,7 +19,8 @@ defaults:
 
 jobs:
   autobump:
-    runs-on: ubuntu-latest
+    # cask audit과 livecheck에 plutil, hdiutil이 필요하다.
+    runs-on: macos-26
     permissions:
       contents: write
       pull-requests: write
