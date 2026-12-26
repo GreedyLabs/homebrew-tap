@@ -20,6 +20,6 @@ class GranterCli < Formula
 
   test do
     system bin/"granter", "config", "--api-key", "test"
-    assert_match "유효하지 않은 API key이거나 권한이 없습니다.", shell_output("#{bin}/granter tags 2>&1", 1)
+    assert_match "API error 401", shell_output("#{bin}/granter tags 2>&1", 1)
   end
 end
