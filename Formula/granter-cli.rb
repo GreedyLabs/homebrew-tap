@@ -1,8 +1,8 @@
 class GranterCli < Formula
   desc "Granter command-line tool"
   homepage "https://github.com/granter-biz"
-  url "https://registry.npmjs.org/@granter-biz/cli/-/cli-0.13.0.tgz"
-  sha256 "3c36b285b458eb8808047f9eb3d59ff44aded25486a6624006b81c76338e92a9"
+  url "https://registry.npmjs.org/@granter-biz/cli/-/cli-0.14.0.tgz"
+  sha256 "28598ee9eaf4731ba2b6ff79918699ac9fa7c85f7ae62e31142157f8584a7e85"
   license "MIT"
 
   bottle do
