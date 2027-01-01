@@ -1,9 +1,9 @@
 cask "hdrview" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.1.0"
-  sha256 arm:   "dcb987f6e47fe08de89345e58f2ec44398632315d9b846db7c6afa25828ed59d",
-         intel: "5f550d903aa186c608c16674bdc41a167e352b2955b124c84465a51be1f25d06"
+  version "3.2.0"
+  sha256 arm:   "3de51b15de864a5c9feff43548e8fbab07e5a762f19be599f233de1cfde96607",
+         intel: "b9b207686aaf84c23a3973732dd7a0e7fe4e9ec9a03e19735536d8b4babb4cc3"
 
   url "https://github.com/wkjarosz/hdrview/releases/download/v#{version}/HDRView-#{version}-#{arch}.dmg"
   name "HDRView"
